@@ -7,6 +7,7 @@ Messages will be sent from the GUI to the Arduino in the format: <br>
 
 <tr> 
 <td> Signal Start /td>
+<td></td>
 </tr>
 
 <tr>
@@ -21,6 +22,7 @@ Messages will be sent from the GUI to the Arduino in the format: <br>
 
 <tr>
 <td> Signal End </td>
+<td></td>
 </tr>
 
 </table>
