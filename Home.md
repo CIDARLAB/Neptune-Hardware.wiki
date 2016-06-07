@@ -5,10 +5,7 @@ Telecommunications Protocol
 Messages will be sent from the GUI to the Arduino in the format: <br>
 <table>
 
-<tr> 
-<td> Signal Start /td>
-<td></td>
-</tr>
+
 
 <tr>
 <td> Pump I.d. </td>
@@ -20,10 +17,6 @@ Messages will be sent from the GUI to the Arduino in the format: <br>
 <td> 13 bits </td>
 </tr>
 
-<tr>
-<td> Signal End </td>
-<td></td>
-</tr>
 
 </table>
 
