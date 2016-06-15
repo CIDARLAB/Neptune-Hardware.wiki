@@ -26,4 +26,8 @@ Messages will be sent from the GUI to the Arduino in the format: <br>
 <p> yyyy represents the PWM value to apply to the selected pump </p>
 </br> 
 <p> 's' and 'e' are characters signifying the start and end of the message, respectively </p>
+</br> 
+<p> Therefore, and example message will take the form: 's00012100e' , which translates to, </p>
+</br>
+<p> "apply the PWM value 2100 to pump 1" </p>
 
