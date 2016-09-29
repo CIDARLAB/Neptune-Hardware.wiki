@@ -8,15 +8,15 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 3) [Mapping Mechanical Motion] (Home)  
 
-4) [3D Parts, solidwrorks --> OpenSCad,iterations] (Home)  
+4) [3D Parts, solidworks --> OpenSCad,iterations] (Home)  
 
 5) [Baseboard, wood, shelves, puzzle pieces, MEC board] (Home)  
 
-6) [PWM Flow Rate, Firmware] (Home)  
+6) [Firmware (PWM flow rate, communication protocol, controlling valves or syringes on timer, etc)] (Home)  
 
 7) [Precision Calculations] (Home)  
 
-8) [Constant Flow Rate, Software] (Home)  
+8) [Software (Constant Flow rate, Servo/Syringe database on build page, Initalization, dispension from control page] (Home)  
 
 9) [Initialization , what is needed(Testing servos)] (Home)  
 
