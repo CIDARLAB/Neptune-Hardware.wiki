@@ -12,11 +12,13 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 6) [Firmware] (Firmware)  
 
-7) [Precision Calculations] (Home)  
+8) [Constant Flow rate] (
 
-8) [Software (Constant Flow rate, Servo/Syringe database on build page, Initalization, dispension from control page] (Home)  
+9) [GUI Integration (servo/syringe database on build page, dispension on control, the link] (GUI Integration)
 
-9) [Initialization , what is needed(Testing servos)] (Home)  
+9) [Initialization , what is needed(Testing servos)] (Initialization)  
+
+8) [Accuracy Limits] (Accuracy Limits)
 
 10) [State of System for iGEM 2016] (State of System for iGEM 2016)  
 
