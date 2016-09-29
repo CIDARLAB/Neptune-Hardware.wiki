@@ -1,4 +1,4 @@
-## Firmware Table of Contents
+## Contents
 1) [Basic Firmware] (#Basic Firmware)  
 
 2) [Communication Protocol] (#Communication Protocol)  
