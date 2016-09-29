@@ -1,6 +1,8 @@
 ## Contents
 
-1) Arduino Shield
+1) All connections overview
+
+2) Arduino Shield
 -Capacitors
 
-2) Power
+3) Power
