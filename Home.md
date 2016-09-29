@@ -1,5 +1,16 @@
-[Link Text](Home)
+# Zach Section Wiki Overview
+The purpose of this section is to record, in detail, what Zach Lasiuk did in regards to hardware for the iGEM 2016 team.
 
+# Zach's Table of Contents
+1) [Choosing Mechanical System](Home)
+2) [Choosing Electrical System] (Home)
+3) [Mapping Mechanical Motion] (Home)
+4) [3D Parts, solidwrorks --> openscad,iterations] (Home)
+5) [Baseboard, wood, shelves, puzzle pieces, MEC board] (Home)
+6) [PWM Flow Rate, Firmware] (Home)
+7) [Precision Calculations] (Home)
+8) [Constant Flow Rate, Software] (Home)
+9) [Initialization , what is needed(Testing servos)] (Home)
 
 Welcome to the iGEM2016-Hardware wiki!
 
