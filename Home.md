@@ -10,6 +10,8 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 5) [Mounting Hardware] (Mounting Hardware)  
 
+6) [Electronics] (Electronics)
+
 6) [Firmware] (Firmware)  
 
 8) [Constant Flow Rate] (Constant Flow Rate)
