@@ -6,6 +6,12 @@
 3) [Firmware] (#Firmware)
 -Protocol
 
-4) [System Limitations] (#System Limitations)  
--# servos  (band limited by computer baud rate, power consumption)
--# 
+4) [Electronics] (#Electronics)
+
+5) [Software] (#Software)
+-init on build
+-overview on assembly page
+-interface on software
+
+6) [System Limitations] (#System Limitations)  
+- servos  (band limited by computer baud rate, power consumption)
