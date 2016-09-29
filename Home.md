@@ -12,7 +12,7 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 5) [Baseboard, wood, shelves, puzzle pieces, MEC board] (Home)  
 
-6) [Firmware (PWM flow rate, communication protocol, controlling valves or syringes on timer, etc)] (Firmware)  
+6) [Firmware] (Firmware)  
 
 7) [Precision Calculations] (Home)  
 
