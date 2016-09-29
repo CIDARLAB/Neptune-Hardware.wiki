@@ -12,7 +12,7 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 6) [Firmware] (Firmware)  
 
-8) [Constant Flow rate] (
+8) [Constant Flow Rate] (Constant Flow Rate)
 
 9) [GUI Integration (servo/syringe database on build page, dispension on control, the link] (GUI Integration)
 
