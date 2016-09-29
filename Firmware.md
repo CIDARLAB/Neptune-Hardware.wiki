@@ -29,14 +29,9 @@ Messages will be sent from the GUI to the Arduino in the format: <br>
 </tr>
 
 </table>
-</br>
-<p> xxxx represents the pump number to control </p>
-</br> 
-<p> yyyy represents the PWM value to apply to the selected pump </p>
-</br> 
-<p> 's' and 'e' are characters signifying the start and end of the message, respectively </p>
-</br> 
-<p> Therefore, and example message will take the form: 's00012100e' , which translates to, </p>
-</br>
-<p> "apply the PWM value 2100 to pump 1" </p>
+xxxx represents the pump number to control
+yyyy represents the PWM value to apply to the selected pump 
+'s' and 'e' are characters signifying the start and end of the message, respectively 
+Therefore, and example message will take the form: 's00012100e' , which translates to,
+"apply the PWM value 2100 to pump 1" </p>
 
