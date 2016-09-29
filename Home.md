@@ -20,6 +20,7 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 9) [Initialization , what is needed(Testing servos)] (Home)  
 
+10) [State of System for iGEM 2016] (Home)  
 
 
 
