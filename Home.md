@@ -2,9 +2,7 @@
 The purpose of this section is to record, in detail, what Zach Lasiuk did in regards to hardware for the iGEM 2016 team.
 
 # Zach's Table of Contents
-1) [Choosing Mechanical System](Home)  
-
-2) [Choosing Electrical System] (Home)  
+1) [Choosing Mechanical and Electrical Systems](Choosing Mechanical and Electrical Systems)  
 
 3) [Mapping Mechanical Motion] (Home)  
 
