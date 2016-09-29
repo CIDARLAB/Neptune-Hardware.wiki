@@ -33,5 +33,7 @@ xxxx represents the pump number to control
 yyyy represents the PWM value to apply to the selected pump 
 's' and 'e' are characters signifying the start and end of the message, respectively 
 Therefore, and example message will take the form: 's00012100e' , which translates to,
-"apply the PWM value 2100 to pump 1" </p>
+"apply the PWM value 2100 to pump 1".
+
+This system is flawed in that it wastes bandwidth with start and end characters which are proved to be unnecessary for reliable communication.
 
