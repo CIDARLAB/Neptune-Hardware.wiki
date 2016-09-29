@@ -11,3 +11,4 @@
 3) [Programming Approach] (#Programming Approach)
 -Python overview, linear extrapolation with 2 lookup tables
 -learned JavaScript, implimented
+-up and down provided problems i had to overcome
