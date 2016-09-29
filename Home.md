@@ -6,7 +6,7 @@ The purpose of this section is to record, in detail, what Zach Lasiuk did in reg
 
 3) [Mapping Mechanical Motion] (Home)  
 
-4) [3D Hardware, solidworks --> OpenSCad,iterations] (3D Hardware)  
+4) [3D Hardware] (3D Hardware)  
 
 5) [Mounting Hardware] (Mounting Hardware)  
 
