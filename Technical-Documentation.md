@@ -21,6 +21,16 @@
     * servo hole distance from top of servo = 6.25;
     * servo hole separation = 0;
 
+* HS-805BB (Mega Quarter Scale Analog)
+  * Electrical
+    * PWM_min = 145
+    * PWM_max = 470
+  * Mechanical
+    * servo_w = 66;
+    * servo_h = 30;
+    * servo hole diameter = 6;
+    * servo hole distance from top of servo = 6;
+    * servo hole separation = 18;
 
 # Parametric Files
 ## Syringe Attachments
@@ -59,6 +69,13 @@
   * servo hole diameter = 2;
   * servo hole distance from top of servo = 6.25;
   * servo hole separation = 0;
+
+* HS-805BB (Mega Quarter Scale)
+  * servo_w = 66;
+  * servo_h = 30;
+  * servo hole diameter = 6;
+  * servo hole distance from top of servo = 6;
+  * servo hole separation = 18;
 
 ## Syringe Holder
 * 1cc:
