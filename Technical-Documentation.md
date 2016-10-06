@@ -1,5 +1,28 @@
+# Servo Parameters
+* FS5106B (Medium Analog)
+  * Electrical
+    * PWM_min = 180
+    * PWM_max = 470
+  * Mechanical
+    * servo_w = 40;
+    * servo_h = 20;
+    * servo hole diameter = 4;
+    * servo hole distance from top of servo = 5;
+    * servo hole separation = 9.5;
+
+* SG92R (Small Analog)
+  * Electrical
+    * PWM_min = 180
+    * PWM_max = 470
+  * Mechanical
+    * servo_w = 40;
+    * servo_h = 20;
+    * servo hole diameter = 4;
+    * servo hole distance from top of servo = 5;
+    * servo hole separation = 9.5;
 
 
+# Parametric Files
 ## Syringe Attachments
 * 1cc:
   * plunger end thickness: 1.6 mm 
@@ -23,7 +46,7 @@
 
 ## Servo Holder
 
-* Medium (FS510..)
+* FS5106B (Medium Analog)
   * servo_w = 40;
   * servo_h = 20;
   * servo hole diameter = 4;
