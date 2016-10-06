@@ -2,11 +2,30 @@
 
 ## Syringe Attachments
 * 1cc:
-  * thickness: 1.6 mm 
+  * plunger end thickness: 1.6 mm 
   * plunger end diameter:  8.5 mm
   * slots diameter:  4 mm
 
-* 1cc:
-  * thickness: 1.6 mm 
-  * plunger end diameter:  8.5 mm
-  * slots diameter:  4 mm
+* 3cc:
+  * plunger end thickness: 1.45 mm 
+  * plunger end diameter:  12.65 mm
+  * slots diameter:  9 mm
+
+* 10cc:
+  * plunger end thickness: 1.85 mm 
+  * plunger end diameter:  16.65 mm
+  * slots diameter:  11 mm
+
+* 60cc:
+  * plunger end thickness: 2.6 mm 
+  * plunger end diameter:  30.5 mm
+  * slots diameter:  19 mm
+
+## Servo Holder
+
+* Medium (FS510..)
+  * servo_w = 40;
+  * servo_h = 20;
+  * servo hole diameter = 4;
+  * servo hole distance from top of servo = 5;
+  * servo hole separation = 9.5;
