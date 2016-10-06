@@ -29,3 +29,22 @@
   * servo hole diameter = 4;
   * servo hole distance from top of servo = 5;
   * servo hole separation = 9.5;
+
+
+## Syringe Holder
+* 1cc:
+  * plunger flange thickness: 1.6 mm 
+  * plunger outer diameter:  6.2 mm
+
+* 3cc:
+  * plunger flange thickness: 1.8 mm 
+  * plunger outer diameter:  10.65 mm
+
+* 10cc:
+  * plunger flange thickness: 1.9 mm 
+  * plunger outer diameter:  16.5 mm
+* 60cc:
+  * plunger flange thickness: 2.6 mm 
+  * plunger outer diameter:  30.7 mm
+
+
