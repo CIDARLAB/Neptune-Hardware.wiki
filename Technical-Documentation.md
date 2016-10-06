@@ -12,14 +12,14 @@
 
 * SG92R (Small Analog)
   * Electrical
-    * PWM_min = 180
-    * PWM_max = 470
+    * PWM_min = 110
+    * PWM_max = 460
   * Mechanical
-    * servo_w = 40;
-    * servo_h = 20;
-    * servo hole diameter = 4;
-    * servo hole distance from top of servo = 5;
-    * servo hole separation = 9.5;
+    * servo_w = 22.75;
+    * servo_h = 12.5;
+    * servo hole diameter = 2;
+    * servo hole distance from top of servo = 6.25;
+    * servo hole separation = 0;
 
 
 # Parametric Files
@@ -53,6 +53,12 @@
   * servo hole distance from top of servo = 5;
   * servo hole separation = 9.5;
 
+* SG92R (Micro Analog)
+  * servo_w = 22.75;
+  * servo_h = 12.5;
+  * servo hole diameter = 2;
+  * servo hole distance from top of servo = 6.25;
+  * servo hole separation = 0;
 
 ## Syringe Holder
 * 1cc:
