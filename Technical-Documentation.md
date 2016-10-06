@@ -1,7 +1,7 @@
 # Servo Parameters
 * FS5106B (Medium Analog)
   * Electrical
-    * PWM_min = 180
+    * PWM_min = 170
     * PWM_max = 470
   * Mechanical
     * servo_w = 40;
