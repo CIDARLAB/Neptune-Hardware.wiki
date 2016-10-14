@@ -38,7 +38,7 @@ This section details how to assemble the system properly. Please follow this to 
 The Arduino firmware expects instructions via either 8 or 12 numbers in a row. These are explained below:
 | #### | #### | #### |
 | ------------- |:-------------:| -------------:   |
-| Pump ID       | PWM Value     | Time to dispense |
+| Pump ID       | PWM Value     | Time to Dispense |
 
 *NOTE: Time to dispense is optional, and if absent the servo will go to specified PWM value as fast as possible.
 
@@ -50,3 +50,12 @@ This results in the syringe having two modes: VALVE mode (sending only 8 numbers
 + 0021 will send commands to pin 5 on shield 2
 + 0032 will send commands to pin 0 on shield 3
 + etc...
+
+### PWM Value
++ Each servo has a set minimum and maximum value at a specified update rate. These values can be found on the [Technical Documentation] (Technical Documentation) page.
++ 0180 will send PWM value of 180 to the servo 
++ 2000 will send PWM value of 2000 to the servo
++ Note that the actual analog value sent to the servo depends on the update rate through the following formula: (PWM_value/2^12)*(1/update_rate)
+
+### Time to Dispense
++ Time in se
