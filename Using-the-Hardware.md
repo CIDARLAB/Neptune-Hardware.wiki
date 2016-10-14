@@ -22,4 +22,4 @@ This section details how to assemble the system properly. Please follow this to 
 
 ## Firmware Calibration
 ### Using Arduino IDE
-+ Set servo to its lowest PWM setting (lookup on [this page] ().
++ Set servo to its lowest PWM setting (lookup on the [Technical Documentation] (Technical Documentation) page.
