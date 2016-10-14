@@ -36,14 +36,7 @@ This section details how to assemble the system properly. Please follow this to 
 
 #Controlling via Arduino IDE
 The Arduino firmware expects instructions via either 8 or 12 numbers in a row. These are explained below:
-| Pump ID | PWM Value | Time to Dispense |
-| --- | --- | --- |
-| Pump ID | PWM Value | Time to Dispense |
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Pump ID -- PWM Value -- Time to Dispense
 
 *NOTE: Time to dispense is optional, and if absent the servo will go to specified PWM value as fast as possible.
 
@@ -67,3 +60,8 @@ This results in the syringe having two modes: VALVE mode (sending only 8 numbers
 + 0030 instructs servo to take 30 seconds to go from its current PWM value and position to the desired PWM value and position
 + 0120 instructs servo to take 120 seconds to go from its current PWM value and position to the desired PWM value and position
 + etc...
+
+### Overall examples
++ 00010300 sends Pump 1 on shield 1 a PWM value of 300 as a valve (as fast as possible)
++ 03602000060 sends Pump 4 on shield 3 to PWM value 200 in 60 seconds in even PWM increments. For example, if the servo was already at PWM value 320, it will send out 2 PWM values per second to the servo for 60 seconds until the servo receives a PWM value of 200.
+
