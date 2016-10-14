@@ -3,6 +3,8 @@
 
 2) [Controlling via Arduino IDE] (#Controlling via Arduino IDE)
 
+3) [Controlling via Neptune's GUI] (#Controlling via Neptune's GUI)
+
 
 #Setting up the system
 This section details how to assemble the system properly. Please follow this to ensure your system works correctly and as intended.
@@ -66,3 +68,8 @@ This results in the syringe having two modes: VALVE mode (sending only 8 numbers
 + 00010300 sends Pump 1 on shield 1 a PWM value of 300 as a valve (as fast as possible)
 + 03602000060 sends Pump 4 on shield 3 to PWM value 200 in 60 seconds in even PWM increments. For example, if the servo was already at PWM value 320, it will send out 2 PWM values per second to the servo for 60 seconds until the servo receives a PWM value of 200. This is a dispenser.
 
+#Controlling via Neptune's GUI
++ Going from the build page, select the servos and syringes you will be using.
++ Assemble system through steps detailed above.
++ On the Control page, simply click on a valve to open and close it. You can edit how much it opens and closes on the settings page.
++ To operate dispensers, select one and either (1) press on the up/down arrow keys or (2) enter a flow rate.
