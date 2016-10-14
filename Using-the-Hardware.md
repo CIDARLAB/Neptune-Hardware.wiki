@@ -44,9 +44,9 @@ The Arduino firmware expects instructions via either 8 or 12 numbers in a row. T
 
 This results in the syringe having two modes: VALVE mode (sending only 8 numbers) and DISPENSER mode (sending 12 numbers).
 ### Pump ID
-+0000 will send commands to pin 0 on shield 1
-+0005 will send commands to pin 5 on shield 1
-+0016 will send commands to pin 0 on shield 2
-+0021 will send commands to pin 5 on shield 2
-+0032 will send commands to pin 0 on shield 3
-+etc...
++ 0000 will send commands to pin 0 on shield 1
++ 0005 will send commands to pin 5 on shield 1
++ 0016 will send commands to pin 0 on shield 2
++ 0021 will send commands to pin 5 on shield 2
++ 0032 will send commands to pin 0 on shield 3
++ etc...
