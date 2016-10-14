@@ -35,11 +35,18 @@ This section details how to assemble the system properly. Please follow this to 
 + Set syringe to pull all the way back and verify that it moved clockwise backwards.
 
 #Controlling via Arduino IDE
-The Arduino firmware expects instructions in either of the following formats:
-Valves: ########
-Dispensers: ############
-Here is a breakdown of each:
-### Valves
+The Arduino firmware expects instructions via either 8 or 12 numbers in a row. These are explained below:
 | #### | #### | #### |
 | ------------- |:-------------:| -------------:   |
 | Pump ID       | PWM Value     | Time to dispense |
+
+*NOTE: Time to dispense is optional, and if absent the servo will go to specified PWM value as fast as possible.
+
+This results in the syringe having two modes: VALVE mode (sending only 8 numbers) and DISPENSER mode (sending 12 numbers).
+### Pump ID
++0000 will send commands to pin 0 on shield 1
++0005 will send commands to pin 5 on shield 1
++0016 will send commands to pin 0 on shield 2
++0021 will send commands to pin 5 on shield 2
++0032 will send commands to pin 0 on shield 3
++etc...
