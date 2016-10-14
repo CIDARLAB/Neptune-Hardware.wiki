@@ -63,5 +63,5 @@ This results in the syringe having two modes: VALVE mode (sending only 8 numbers
 
 ### Overall examples
 + 00010300 sends Pump 1 on shield 1 a PWM value of 300 as a valve (as fast as possible)
-+ 03602000060 sends Pump 4 on shield 3 to PWM value 200 in 60 seconds in even PWM increments. For example, if the servo was already at PWM value 320, it will send out 2 PWM values per second to the servo for 60 seconds until the servo receives a PWM value of 200.
++ 03602000060 sends Pump 4 on shield 3 to PWM value 200 in 60 seconds in even PWM increments. For example, if the servo was already at PWM value 320, it will send out 2 PWM values per second to the servo for 60 seconds until the servo receives a PWM value of 200. This is a dispenser.
 
