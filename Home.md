@@ -2,6 +2,9 @@
 The purpose of this section is to record, in detail, what hardware was completed did in regards to hardware for the iGEM 2016 team.
 
 # Table of Contents
+
+0) [Using the Hardware] (Using the Hardware)
+
 1) [Choosing Mechanical and Electrical Systems](Choosing Mechanical and Electrical Systems)  
 
 3) [Mapping Mechanical Motion] (Home)  
@@ -26,28 +29,5 @@ The purpose of this section is to record, in detail, what hardware was completed
 
 
 
-# Servo and Syringe Parametric Values
-
-{|
-! 1cc Holder
-! Amount
-! Cost
-|-
-|Orange
-|10
-|7.00
-|-
-|Bread
-|4
-|3.00
-|-
-|Butter
-|1
-|5.00
-|-
-!Total
-|
-|15.00
-|}
 
 
