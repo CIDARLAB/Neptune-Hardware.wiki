@@ -58,4 +58,7 @@ This results in the syringe having two modes: VALVE mode (sending only 8 numbers
 + Note that the actual analog value sent to the servo depends on the update rate through the following formula: _(PWM_value/2^12)*(1/update_rate)_
 
 ### Time to Dispense
-+ Time in se
++ Time in seconds to get from the current PWM value to desired PWM value.
++ 0030 instructs servo to take 30 seconds to go from its current PWM value and position to the desired PWM value and position
++ 0120 instructs servo to take 120 seconds to go from its current PWM value and position to the desired PWM value and position
++ etc...
