@@ -40,8 +40,6 @@ Valves: ########
 Dispensers: ############
 Here is a breakdown of each:
 ### Valves
-| #### | #### | 
-| ------------- |:-------------:| 
-| col 3 is      | right-aligned |
-| col 2 is      | centered      |
-| zebra stripes | are neat      |
+| #### | #### | #### |
+| ------------- |:-------------:| -------------:   |
+| Pump ID       | PWM Value     | Time to dispense |
