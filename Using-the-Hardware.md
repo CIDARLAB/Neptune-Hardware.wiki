@@ -37,7 +37,7 @@ This section details how to assemble the system properly. Please follow this to 
 #Controlling via Arduino IDE
 The Arduino firmware expects instructions via either 8 or 12 numbers in a row. These are explained below:
 | #### | #### | #### |
-| ------------- |:-------------:| -------------:   |
+| ------------- |-------------| -------------|
 | Pump ID       | PWM Value     | Time to Dispense |
 
 *NOTE: Time to dispense is optional, and if absent the servo will go to specified PWM value as fast as possible.
