@@ -33,3 +33,15 @@ This section details how to assemble the system properly. Please follow this to 
 + Unscrew servo arm from servo.
 + Screw back in parallel to the ground such that the arm will move clockwise when pulling back on the syringe. Ensure that the syringe is dispensed fully at this stage (plunger is at 0 uL dispensed).
 + Set syringe to pull all the way back and verify that it moved clockwise backwards.
+
+#Controlling via Arduino IDE
+The Arduino firmware expects instructions in either of the following formats:
+Valves: ########
+Dispensers: ############
+Here is a breakdown of each:
+### Valves
+| #### | #### | 
+| ------------- |:-------------:| 
+| col 3 is      | right-aligned |
+| col 2 is      | centered      |
+| zebra stripes | are neat      |
