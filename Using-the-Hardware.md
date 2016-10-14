@@ -40,10 +40,9 @@ The Arduino firmware expects instructions via either 8 or 12 numbers in a row. T
 | --- | --- | --- |
 | Pump ID | PWM Value | Time to Dispense |
 
-Markdown | Less | Pretty
+#### | #### | ####
 --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Pump ID | PWM Value | Time to Dispense
 
 *NOTE: Time to dispense is optional, and if absent the servo will go to specified PWM value as fast as possible.
 
