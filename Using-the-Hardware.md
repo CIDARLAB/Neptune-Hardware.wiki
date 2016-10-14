@@ -5,3 +5,21 @@
 
 
 #Setting up the system
+This section details how to assemble the system properly. Please follow this to ensure your system works correctly and as intended.
+### Mechanical Setup
++ Screw in servo to servo holder
++ Screw in servo arm to servo parallel to the ground
++ Screw in servo holder to MEC board
++ Screw in piston rod to servo arm, in the hole farthest away from the center and closest to the syringe
++ Screw in piston rod to syringe attachment
++ Slip syringe in syringe attachment
++ Slip syringe in syringe holder
++ Orient syringe holder so piston arm is straight and the syringe holder is over holes of MEC board
++ If needed, unscrew the servo holder a bit and slide back and forth to ensure piston rod is straight
++ Slip syringe out of syringe holder
++ Screw in syringe holder to MEC board
++ Slip syringe into syringe holder
+
+## Firmware Calibration
+### Using Arduino IDE
++ Set servo to its lowest PWM setting (lookup on [this page] ().
