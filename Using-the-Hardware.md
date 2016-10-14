@@ -40,6 +40,11 @@ The Arduino firmware expects instructions via either 8 or 12 numbers in a row. T
 | --- | --- | --- |
 | Pump ID | PWM Value | Time to Dispense |
 
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
 *NOTE: Time to dispense is optional, and if absent the servo will go to specified PWM value as fast as possible.
 
 This results in the syringe having two modes: VALVE mode (sending only 8 numbers) and DISPENSER mode (sending 12 numbers).
