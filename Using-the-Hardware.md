@@ -53,6 +53,7 @@ This results in the syringe having two modes: VALVE mode (sending only 8 numbers
 + Each servo has a set minimum and maximum value at a specified update rate. These values can be found on the [Technical Documentation] (Technical Documentation) page.
 + 0180 will send PWM value of 180 to the servo 
 + 2000 will send PWM value of 2000 to the servo
++ etc...
 + Note that the actual analog value sent to the servo depends on the update rate through the following formula: _(PWM_value/2^12)*(1/update_rate)_
 
 ### Time to Dispense
