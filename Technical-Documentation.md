@@ -1,10 +1,10 @@
-| Servo     | PWM_min | PWM_max | servo_w | servo_h | hole diameter | hole distance from top| hole separation |
-| ---       | ---     | ---     | ---     | ---     | ---           | ---                   | ---             |
-| HS-5645MG | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
-| HS-5485HB | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
-| FS5106B   | 170     | 470     | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
-| SR92R     | 110     | 460     | 22.75 mm| 12.5 mm | 2 mm          | 6.25 mm               | 0 mm            |
-| HS-805BB  | 145     | 170     | 66 mm   | 30 mm   | 6 mm          | 6 mm                  | 18 mm           |
+| Servo     | Type    | PWM_min | PWM_max | servo_w | servo_h | hole diameter | hole distance from top| hole separation |
+| ---       | ---     | ---     | ---     | ---     | ---     | ---           | ---                   | ---             |
+| HS-5645MG | Digital | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
+| HS-5485HB | Digital | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
+| FS5106B   | Analog  | 170     | 470     | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
+| SR92R     | Analog  | 110     | 460     | 22.75 mm| 12.5 mm | 2 mm          | 6.25 mm               | 0 mm            |
+| HS-805BB  | Analog  | 145     | 170     | 66 mm   | 30 mm   | 6 mm          | 6 mm                  | 18 mm           |
  
 * HS-805BB (Mega Quarter Scale Analog)
   * Electrical
