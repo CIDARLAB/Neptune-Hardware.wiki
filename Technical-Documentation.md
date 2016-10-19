@@ -1,4 +1,26 @@
 # Servo Parameters
+* HS-5645MG (Medium Digital)
+  * Electrical
+    * PWM_min = 1000
+    * PWM_max = 2500
+  * Mechanical
+    * servo_w = 40;
+    * servo_h = 20;
+    * servo hole diameter = 4;
+    * servo hole distance from top of servo = 5;
+    * servo hole separation = 9.5;
+
+* HS-5485HB (Medium Digital)
+  * Electrical
+    * PWM_min = 1000
+    * PWM_max = 2500
+  * Mechanical
+    * servo_w = 40;
+    * servo_h = 20;
+    * servo hole diameter = 4;
+    * servo hole distance from top of servo = 5;
+    * servo hole separation = 9.5;
+
 * FS5106B (Medium Analog)
   * Electrical
     * PWM_min = 170
