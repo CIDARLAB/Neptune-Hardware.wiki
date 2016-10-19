@@ -1,6 +1,11 @@
 | Servo     | PWM_min | PWM_max | servo_w | servo_h | hole diameter | hole distance from top| hole separation |
 | ---       | ---     | ---     | ---     | ---     | ---           | ---                   | ---             |
 | HS-5645MG | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
+| HS-5485HB | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
+| FS5106B   | 170     | 470     | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
+| SR92R     | 110     | 460     | 22.75 mm| 12.5 mm | 2 mm          | 6.25 mm               | 0 mm            |
+
+
 # Servo Parameters
 * HS-5645MG (Medium Digital)
   * Electrical
