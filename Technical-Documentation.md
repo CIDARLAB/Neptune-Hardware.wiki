@@ -4,8 +4,18 @@
 | HS-5485HB | 1000    | 2500    | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
 | FS5106B   | 170     | 470     | 40 mm   | 20 mm   | 4 mm          | 5 mm                  | 9.5 mm          |
 | SR92R     | 110     | 460     | 22.75 mm| 12.5 mm | 2 mm          | 6.25 mm               | 0 mm            |
-
-
+| HS-805BB  | 145     | 170     | 66 mm   | 30 mm   | 6 mm          | 6 mm                  | 18 mm           |
+ 
+* HS-805BB (Mega Quarter Scale Analog)
+  * Electrical
+    * PWM_min = 145
+    * PWM_max = 470
+  * Mechanical
+    * servo_w = 66;
+    * servo_h = 30;
+    * servo hole diameter = 6;
+    * servo hole distance from top of servo = 6;
+    * servo hole separation = 18;
 # Servo Parameters
 * HS-5645MG (Medium Digital)
   * Electrical
