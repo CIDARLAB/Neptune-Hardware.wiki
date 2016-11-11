@@ -1,5 +1,8 @@
 # Table of Contents
 
+1. [Syringe Pump Technical Documentation](Syringe-Pump-Technical-Documentation)
+1. [Pump Array Setup](Pump-Array-Setup)
+
 [Using the Hardware] (Using the Hardware)
 
 [Choosing Mechanical and Electrical Systems](Choosing Mechanical and Electrical Systems)  
