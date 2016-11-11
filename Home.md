@@ -1,6 +1,3 @@
-## Wiki Overview
-The purpose of this section is to record, in detail, what hardware was completed did in regards to hardware for the iGEM 2016 team.
-
 # Table of Contents
 
 0) [Using the Hardware] (Using the Hardware)
