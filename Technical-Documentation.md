@@ -6,7 +6,7 @@
 | SR92R     | Analog  | 110     | 460     | 22.75 mm| 12.5 mm | 2 mm          | 6.25 mm               | 0 mm            |
 | HS-805BB  | Analog  | 145     | 170     | 66 mm   | 30 mm   | 6 mm          | 6 mm                  | 18 mm           |
  
-# Parametric Files
+# Parametric Designs
 ## Syringe Attachments
 * 1cc:
   * plunger end thickness: 1.6 mm 
