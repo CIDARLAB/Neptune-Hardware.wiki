@@ -48,6 +48,18 @@ If you are using analog servos on shield 0, the line should read:
 
 + NOTE: YOU CANNOT USE ANALOG AND DIGITAL SERVOS ON THE SAME SHIELD! This is impossible due to the inner-workings of the shields used. If bot digital and analog servos are desired/chosen, simply buy two servo shields.
 
+### Electrical Setup
++ Solder on the following components on the Arduino Mega:
+  + Noting. Do not solder onto this board!
++ Solder on the following components on EACH Arduino motor control shield:
+  + Barrel power connector (where the power is marked)
+  + Capacitor (where capacitor spot is marked)
+  + Headers (to stand on Arduino Mega or other shields)
+  + Right-angle headers (to attach servos to)
++ To stack headers, you must use a drop of solder to bridge the corresponding address jumper for each binary '1' in the address to program the address offset. 
+  + For more info see this link: https://learn.adafruit.com/adafruit-16-channel-pwm-slash-servo-shield/stacking-shields
+
+  
 
 ## Using Arduino IDE
 + Set servo to its lowest PWM setting lookup on the [Technical Documentation] (Technical Documentation) page.
