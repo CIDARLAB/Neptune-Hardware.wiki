@@ -23,14 +23,18 @@ This section details how to assemble the system properly. Please follow this to 
 + Screw in syringe holder to MEC board.
 + Slip syringe into syringe holder.
 
-## Firmware Calibration
-### Using Arduino IDE
+### Firmware Setup
++ Must change lines
+
+
+
+## Using Arduino IDE
 + Set servo to its lowest PWM setting lookup on the [Technical Documentation] (Technical Documentation) page.
 + Unscrew servo arm from servo.
 + Screw back in parallel to the ground such that the arm will move clockwise when pulling back on the syringe. Ensure that the syringe is dispensed fully at this stage (plunger is at 0 uL dispensed).
 + Set servo to its highest PWM setting noted on the [Technical Documentation] (Technical Documentation) page and verify that it moved clockwise backwards.
 
-### Using Neptune GUI
+## Using Neptune GUI
 + Send syringe to maximum, then minimum uL amount.
 + Unscrew servo arm from servo.
 + Screw back in parallel to the ground such that the arm will move clockwise when pulling back on the syringe. Ensure that the syringe is dispensed fully at this stage (plunger is at 0 uL dispensed).
