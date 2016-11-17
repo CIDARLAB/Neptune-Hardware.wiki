@@ -10,8 +10,6 @@
 
 [Mounting Hardware] (Mounting Hardware)  
 
-[Electronics] (Electronics)
-
 [Constant Flow Rate] (Constant Flow Rate)
 
 [GUI Integration] (GUI Integration)
