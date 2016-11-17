@@ -8,10 +8,6 @@
 
 [Using the Hardware] (Using the Hardware)
 
-[Mapping Mechanical Motion] (Home)  
-
-[3D Hardware] (3D Hardware)  
-
 [Mounting Hardware] (Mounting Hardware)  
 
 [Electronics] (Electronics)
