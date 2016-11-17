@@ -22,6 +22,7 @@ This section details how to assemble the system properly. Please follow this to 
 + Slip syringe out of syringe holder.
 + Screw in syringe holder to MEC board.
 + Slip syringe into syringe holder.
+Now you are good to go!
 
 ### Firmware Setup
 + Must change lines including the following code:
@@ -47,6 +48,7 @@ If you are using analog servos on shield 0, the line should read:
   pwm0.setPWMFreq(digital);    // DIGITAL
 
 + NOTE: YOU CANNOT USE ANALOG AND DIGITAL SERVOS ON THE SAME SHIELD! This is impossible due to the inner-workings of the shields used. If bot digital and analog servos are desired/chosen, simply buy two servo shields.
+Now you are good to go!
 
 ### Electrical Setup
 + Solder on the following components on the Arduino Mega:
@@ -58,7 +60,8 @@ If you are using analog servos on shield 0, the line should read:
   + Right-angle headers (to attach servos to)
 + To stack headers, you must use a drop of solder to bridge the corresponding address jumper for each binary '1' in the address to program the address offset. 
   + For more info see this link: https://learn.adafruit.com/adafruit-16-channel-pwm-slash-servo-shield/stacking-shields
-
++ Plug in USB connector to Arduino mega and the barrel laptop power supply to each servo shield; verify that the red and green LEDs are lit for all shields.
+Now you are good to go!
   
 
 ## Using Arduino IDE
