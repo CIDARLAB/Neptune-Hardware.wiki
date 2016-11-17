@@ -6,7 +6,7 @@
 1. [Pump Array Setup](Pump-Array-Setup)
 1. [Neptune Integration Reference](Neptune-Integration-Reference)
 
-[Using the Hardware] (Using the Hardware)
+[Setting up the Hardware] (Using the Hardware)
 
 Initialization , what is needed(Testing servos)
 
