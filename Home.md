@@ -8,8 +8,6 @@
 
 [Using the Hardware] (Using the Hardware)
 
-[Choosing Mechanical and Electrical Systems](Choosing Mechanical and Electrical Systems)  
-
 [Mapping Mechanical Motion] (Home)  
 
 [3D Hardware] (3D Hardware)  
