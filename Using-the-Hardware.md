@@ -30,11 +30,17 @@ This section details how to assemble the system properly. Please follow this to 
   pwm1.begin();
   pwm1.setPWMFreq(digital);   // DIGITAL
 + Replace 'analog' or 'digital' with the correct representation of your system. For example if you are using digital servos on shield 0 (the first shield on the Arduino) then the initialization line should read:
+
   pwm0.begin();
+
   pwm0.setPWMFreq(analog);    // ANALOG
+
 If you are using analog servos on shield 0, the line should read:
+
   pwm0.begin();
+
   pwm0.setPWMFreq(digital);    // DIGITAL
+
 
 
 
