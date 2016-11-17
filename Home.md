@@ -8,8 +8,6 @@
 
 [Setting up the Hardware] (Using the Hardware)
 
-Initialization , what is needed(Testing servos)
-
 [Accuracy Limits] (Accuracy Limits)
 
 
