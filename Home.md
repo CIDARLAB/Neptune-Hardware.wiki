@@ -8,8 +8,6 @@
 
 [Using the Hardware] (Using the Hardware)
 
-[Mounting Hardware] (Mounting Hardware)  
-
 [Constant Flow Rate] (Constant Flow Rate)
 
 [GUI Integration] (GUI Integration)
