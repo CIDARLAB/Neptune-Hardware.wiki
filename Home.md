@@ -8,8 +8,6 @@
 
 [Using the Hardware] (Using the Hardware)
 
-[GUI Integration] (GUI Integration)
-
 Initialization , what is needed(Testing servos)
 
 [Accuracy Limits] (Accuracy Limits)
