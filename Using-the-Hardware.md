@@ -46,7 +46,7 @@ If you are using analog servos on shield 0, the line should read:
 
   pwm0.setPWMFreq(digital);    // DIGITAL
 
-
++ NOTE: YOU CANNOT USE ANALOG AND DIGITAL SERVOS ON THE SAME SHIELD! This is impossible due to the inner-workings of the shields used. If bot digital and analog servos are desired/chosen, simply buy two servo shields.
 
 
 ## Using Arduino IDE
