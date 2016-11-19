@@ -8,9 +8,6 @@
 
 [Setting up the Hardware] (Using the Hardware)
 
-[Accuracy Limits] (Accuracy Limits)
-
-
 
 
 
